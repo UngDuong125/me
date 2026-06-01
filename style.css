@@ -5,8 +5,8 @@
 body {
   margin: 0;
   font-family: Arial, Helvetica, sans-serif;
-  background: #0f1220;
-  color: #f4f4f7;
+  background: #eaf3ff;
+  color: #1f314f;
   line-height: 1.6;
 }
 
@@ -21,7 +21,7 @@ body {
 }
 
 .tag {
-  color: #9ca3ff;
+  color: #5887f7;
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -44,9 +44,8 @@ h3 {
 }
 
 .intro {
-  max-width: 720px;
   font-size: 1.15rem;
-  color: #d6d7e3;
+  color: #3c4f72;
 }
 
 .actions {
@@ -60,7 +59,7 @@ h3 {
   display: inline-block;
   padding: 12px 18px;
   border-radius: 999px;
-  background: #747bff;
+  background: #5b88ff;
   color: white;
   text-decoration: none;
   font-weight: 700;
@@ -68,12 +67,12 @@ h3 {
 
 .button.secondary {
   background: transparent;
-  border: 1px solid #747bff;
+  border: 1px solid #5b88ff;
 }
 
 .card {
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(227, 239, 255, 0.9);
+  border: 1px solid rgba(102, 142, 221, 0.35);
   border-radius: 20px;
   padding: 24px;
   margin: 18px 0;
@@ -81,7 +80,7 @@ h3 {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 2fr);
   gap: 16px;
 }
 
@@ -97,7 +96,7 @@ h3 {
 }
 
 .muted {
-  color: #b7b9c9;
+  color: #6b7c99;
 }
 
 .chips {
@@ -108,8 +107,8 @@ h3 {
 
 .chips span {
   padding: 8px 12px;
-  background: rgba(116, 123, 255, 0.18);
-  border: 1px solid rgba(116, 123, 255, 0.35);
+  background: rgba(91, 136, 255, 0.16);
+  border: 1px solid rgba(91, 136, 255, 0.32);
   border-radius: 999px;
 }
 
