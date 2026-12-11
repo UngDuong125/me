@@ -1,122 +1,178 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ung Duong · Game Builder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&family=Be+Vietnam+Pro:wght@400;600&display=swap" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <main class="page">
     <section class="hero">
+      <p class="tag">Game Builder · Unity / C#</p>
+      <h1>Ung Duong</h1>
       <p class="intro">
-        My name is Ung Duong, and I am a beginner game developer looking for a Game Jam team. </br> I want to learn, contribute, and gain real project experience.
-        I am looking for a Game Jam team where I can learn, contribute, and gain more real project experience.
-        I do not have a lot of experience yet, but I am willing to work hard, communicate clearly, and improve with the team.
+        Sinh viên năm 4 ngành Công nghệ thông tin, Trường Đại học Khoa học Tự nhiên (ĐHQG-HCM).
+        Mình làm game bằng Unity và C#, tự vẽ pixel art, dùng AI để code nhanh hơn,
+        và thích dựng prototype chơi được rồi chỉnh theo phản hồi.
       </p>
       <div class="actions">
-        <a href="mailto:saduong125@gmail.com" class="button">Contact Me</a>
-        <a href="https://github.com/UngDuong125" class="button secondary" style="color: #1f314f;">GitHub</a>
+        <a href="https://ungduong125.itch.io/atable" class="button">▶ Chơi Một Mâm</a>
+        <a href="https://ungduong125.itch.io/eggs" class="button">▶ Chơi Eggs</a>
+        <a href="https://github.com/UngDuong125" class="button secondary">GitHub</a>
+        <a href="mailto:saduong125@gmail.com" class="button secondary">Liên hệ</a>
       </div>
     </section>
 
     <section class="card">
-      <h2>About Me</h2>
-      <p>
-        I am a third-year Information Technology student from University of Science, interested in game development. I have tried small web projects,
-         and I am currently learning how to build better software through practice.
-      </p>
-      <p>
-        My goal for joining a Game Jam is not to be the strongest person in the team, but to become a useful teammate,
-        learn from others, and help finish a playable project.
-      </p>
-    </section>
+      <h2>Game</h2>
 
-    <section class="card">
-      <h2>What I Can Help With</h2>
-      <div class="grid">
-        <div>
-          <h3>Game Development</h3>
-          <p>Basic C#, Unity workflow, simple gameplay logic, scene setup, and willingness to learn fast.</p>
-        </div>
-        <div>
-          <h3>Programming</h3>
-          <p>Basic C++, C#, JavaScript/TypeScript, React, Node.js, Next.js, and NestJS.</p>
-        </div>
-        <div>
-          <h3>Design</h3>
-          <p>Basic understanding of UI/UX principles and ability to create simple mockups.</p>
-          <p>Not a designer, but I can help with simple design tasks (creating 2D pixel assets) and learn from feedback.</p>
-        </div>
-        <div>
-          <h3>Teamwork</h3>
-          <p>Can take a clear task, ask when stuck, document progress, and adapt to team decisions.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="card">
-      <h2>Project Experience</h2>
-      <article class="project">
-        <div>
-          <h3>AeroDine</h3>
-          <p class="muted">Automated Dine-in Workflow and Analytics Platform</p>
-        </div>
+      <article class="project mot-mam">
+        <h3>Một Mâm / 한상</h3>
+        <p class="muted">Unity · C# · Python · Game casual mobile cho cuộc thi Tuần lễ Game Hàn Quốc 2026 · Đã phát hành trên itch.io</p>
         <p>
-          Worked for the Guest Experience side. My assigned area included menu/customer-facing features,
-          routing responsibility, cart-related frontend state, and the menu management module in the backend.
+          Giữ mâm tiệc Việt–Hàn xoay tròn, đãi khách đúng món bằng một cử chỉ duy nhất: giữ để phanh, thả để cắn.
+          Mỗi khách có một hình vùng ăn riêng, nên mỗi màn là một kiểu câu đố. Có 20 màn.
+        </p>
+        <img class="shot" src="img/mot-mam.gif" alt="Gameplay Một Mâm" loading="lazy" onerror="this.remove()" />
+        <ul>
+          <li>Level runner, HUD, menu, tutorial overlay, hệ thống nhạc và SFX (~19 script, ~3.700 dòng).</li>
+          <li>Viết công cụ Python để mô phỏng lời giải và sinh dữ liệu level, dùng để cân bằng độ khó.</li>
+          <li>Tài liệu thiết kế: luật chơi, hồ sơ từng màn, vị trí món.</li>
+          <li>Dùng AI hỗ trợ viết code; lời giải từng màn được kiểm tra lại bằng công cụ mô phỏng.</li>
+        </ul>
+        <p class="links">
+          <a class="play" href="https://ungduong125.itch.io/atable">▶ Chơi trên trình duyệt</a>
+          <a href="https://github.com/UngDuong125/ATable">Mã nguồn</a>
+        </p>
+      </article>
+
+      <article class="project eggs">
+        <h3>Eggs</h3>
+        <p class="muted">Unity · C# · Aseprite · Game puzzle mobile/PC · Đang phát triển, có bản chơi thử trên itch.io</p>
+        <p>
+          Người chơi là thanh tra trứng: soi trứng, xếp vào khay 6×6 và giao đúng đơn cho khách.
+          Mục tiêu thiết kế là người chơi thua vì đặt sai chỗ, không phải vì túi trứng thiếu đơn.
+        </p>
+        <img class="shot" src="img/eggs.gif" alt="Gameplay Eggs" loading="lazy" onerror="this.remove()" />
+        <ul>
+          <li>Thiết kế hệ thống random theo túi và nhóm khách (bag/pool) để kiểm soát độ công bằng.</li>
+          <li>Viết GDD và kế hoạch asset; tự vẽ pixel art bằng Aseprite, một phần art có AI hỗ trợ (~34 script, ~3.850 dòng).</li>
+          <li>Dùng AI để hỗ trợ code và chỉnh gameplay, rồi chơi thử để kiểm tra lại.</li>
+        </ul>
+        <p class="links">
+          <a class="play" href="https://ungduong125.itch.io/eggs">▶ Chơi trên trình duyệt</a>
+          <a href="https://github.com/UngDuong125/Eggs">Mã nguồn và tài liệu thiết kế</a>
+        </p>
+      </article>
+
+      <article class="project spooky">
+        <h3>Spooky Evolution</h3>
+        <p class="muted">Unity · C# · Prototype 2D hành động nhập vai</p>
+        <p>
+          Chiến đấu bằng ma thuật, nhặt vật phẩm, tăng chỉ số và tiến hóa nhân vật.
+          Tự làm art, animation và UI.
+        </p>
+        <img class="shot" src="img/spooky.gif" alt="Gameplay Spooky Evolution" loading="lazy" onerror="this.remove()" />
+        <ul>
+          <li>Chiến đấu và AI kẻ địch, kỹ năng/đạn phép, tính sát thương, máu.</li>
+          <li>Inventory, trang bị, gem gắn vào trang bị, buff chỉ số.</li>
+          <li>Hệ thống nhiệm vụ và phân phối điểm chỉ số (~32 script, ~2.600 dòng).</li>
+        </ul>
+        <!-- TODO: thêm link GitHub, link chơi thử và video gameplay -->
+      </article>
+
+      <article class="project ruby">
+        <h3>Ruby's Adventure (bản mở rộng)</h3>
+        <p class="muted">Unity 6 · C# · URP 2D · Bài tập môn Phát triển game, ĐH Khoa học Tự nhiên</p>
+        <p>
+          Bài tập cá nhân dựng theo tutorial 2D Beginner của Unity: bản đồ tilemap, nhân vật có animation, thanh máu,
+          vật phẩm, vùng gây sát thương, robot và đạn. Ngoài phần tutorial, mình tự làm thêm các tính năng sau:
         </p>
         <ul>
-          <li>Frontend: React + TypeScript structure</li>
-          <li>Backend: NestJS module structure</li>
+          <li>Robot bắn đạn: nhắm vào Ruby khi ở trong tầm, nhấp nháy màu và bắn tia lửa trước khi bắn để người chơi kịp né. Mỗi robot bắt đầu bắn lệch thời điểm ngẫu nhiên để nhiều con không bắn cùng lúc.</li>
+          <li>Hiệu ứng tăng cảm giác chơi: rung camera khi trúng đòn (Cinemachine Impulse), nhân vật nhấp nháy trong lúc bất tử, bụi dưới chân khi chạy, tiếng bước chân.</li>
+          <li>Chu kỳ ngày/đêm bằng Light 2D; đèn lồng của Ruby sáng dần lên khi trời tối.</li>
+          <li>Click chuột để di chuyển (dùng Input System mới), tự dừng khi bị vật cản chặn; phím bấm luôn được ưu tiên hơn chuột.</li>
+          <li>Viết editor script tự dựng prefab đạn, robot bắn đạn và các hiệu ứng particle, chạy lại nhiều lần vẫn an toàn.</li>
         </ul>
-      </article>
-
-      <article class="project">
-        <div>
-          <h3>2D Action Prototype (Unity, C#)</h3>
+        <div class="video">
+          <iframe src="https://www.youtube-nocookie.com/embed/aiMjLQiR0PE" title="Ruby's Adventure gameplay"
+            loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"></iframe>
         </div>
-        <p>
-          Developed a 2D action game prototype using Unity and C#.</br>
-          Implemented player movement, combat skills, enemy behavior, damage calculation, and health systems.</br>
-          Created and integrated all game art assets, animations, and UI elements independently.</br>
-          Designed gameplay interactions using Unity Physics, Prefabs, and Animation systems.</br>
-          Created all visual assets and sprite animations independently.
-        </p>
-      </article>
-
-      <article class="project">
-        <div>
-          <h3>Small Practice Projects</h3>
-          <p class="muted">Web and programming exercises</p>
-        </div>
-        <p>
-          Built small assignments and practice projects using web technologies.
+        <p class="links">
+          <a class="play" href="https://youtu.be/aiMjLQiR0PE">▶ Xem trên YouTube</a>
         </p>
       </article>
     </section>
 
     <section class="card">
-      <h2>Tech Stack</h2>
+      <h2>Thiết kế game</h2>
+      <article class="project">
+        <h3>194s</h3>
+        <p class="muted">Tài liệu thiết kế · Game sinh tồn giải đố point-and-click</p>
+        <p>
+          Người chơi là một nông dân Việt Nam năm 1940 phải sống sót 7 ngày, cân bằng Action Point và độ no,
+          trồng trọt, nấu ăn và trả nợ. Bộ tài liệu gồm hệ thống, economy, NPC, sự kiện, ending và kiến trúc Unity.
+        </p>
+        <p><a href="https://github.com/UngDuong125/194s">Xem tài liệu</a></p>
+      </article>
+    </section>
+
+    <section class="card">
+      <h2>Dự án khác</h2>
+
+      <article class="project">
+        <h3>Todo Tracking</h3>
+        <p class="muted">Kotlin · Jetpack Compose · Room · App Android</p>
+        <p>
+          App việc hằng ngày theo kiểu RPG: hoàn thành tác vụ để nhận EXP, điểm chỉ số và lên cấp kỹ năng;
+          có quái và boss theo sức mạnh. Offline-first, thiết kế sẵn để đồng bộ server (~124 file Kotlin, 64 commit).
+        </p>
+        <p><a href="https://github.com/UngDuong125/Todo_Tracking">Mã nguồn</a></p>
+      </article>
+
+      <article class="project">
+        <h3>TestArchive</h3>
+        <p class="muted">Next.js · Express · TypeScript · Supabase</p>
+        <p>Hệ thống tạo câu hỏi, bộ đề theo chủ đề và phân phối bài học cho học sinh THCS.</p>
+        <p><a href="https://github.com/UngDuong125/Test">Mã nguồn</a></p>
+      </article>
+
+      <article class="project">
+        <h3>AeroDine</h3>
+        <p class="muted">React · TypeScript · NestJS · Đồ án nhóm</p>
+        <p>
+          Phụ trách phía Guest Experience: tính năng menu cho khách, routing, state giỏ hàng ở frontend
+          và module quản lý menu ở backend.
+        </p>
+      </article>
+    </section>
+
+    <section class="card">
+      <h2>Kỹ năng</h2>
       <div class="chips">
-        <span>C++</span>
-        <span>C#</span>
         <span>Unity</span>
-        <span>JavaScript</span>
+        <span>C#</span>
+        <span>Pixel art (Aseprite)</span>
+        <span>Game design / GDD</span>
+        <span>Python</span>
+        <span>Kotlin</span>
+        <span>C++</span>
         <span>TypeScript</span>
         <span>React</span>
         <span>Next.js</span>
         <span>Node.js</span>
-        <span>NestJS</span>
-        <span>HTML/CSS</span>
+        <span>Git</span>
       </div>
     </section>
 
     <section class="card contact">
-      <h2>Looking For</h2>
-      <p>
-        A beginner-friendly Game Jam team where I can help with simple programming tasks, learn Unity/game workflow,
-        and contribute to finishing a small game.
-      </p>
+      <h2>Liên hệ</h2>
       <p class="muted">Email: saduong125@gmail.com · GitHub: github.com/UngDuong125</p>
     </section>
   </main>
